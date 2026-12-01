@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O Resgate do Robô - Oficina de Robótica 2026</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="game-container">
+    <header id="hud">
+      <span id="hud-phase">FASE 0/8</span>
+      <span id="hud-title">OFICINA DE ROBÓTICA 2026</span>
+      <span id="hud-energy">BATERIA: 100%</span>
+    </header>
+
+    <!-- Tela onde o Pixel Art ganha vida -->
+    <canvas id="game-canvas" width="640" height="320" tabindex="0" aria-label="Área do jogo. No mapa, mova o robô e pressione Enter para entrar na fase próxima."></canvas>
+
+    <!-- Painel dinâmico controlado pela View (Botões RPG, Binário, Certificado) -->
+    <section id="ui-panel"></section>
+  </main>
+
+  <!-- Carregamento ordenado para funcionar offline via duplo clique (file://) -->
+  <script src="js/model/GameModel.js"></script>
+  <script src="js/view/SoundFX.js"></script>
+  <script src="js/view/GameView.js"></script>
+  <script src="js/controller/GameController.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
